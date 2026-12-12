@@ -7,3 +7,5 @@ dist
 .idea/
 .proxyai/
 *.iml
+
+screenshot-tool/
